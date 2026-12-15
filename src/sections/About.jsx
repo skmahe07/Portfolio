@@ -29,10 +29,10 @@ export default function About() {
   }, []);
 
   const stack = [
-    { name: 'Java', bg: 'bg-orange-100 dark:bg-orange-900/30', text: 'text-orange-600 dark:text-orange-400' },
+    { name: 'Java 21', bg: 'bg-orange-100 dark:bg-orange-900/30', text: 'text-orange-600 dark:text-orange-400' },
     { name: 'Spring Boot', bg: 'bg-green-100 dark:bg-green-900/30', text: 'text-green-600 dark:text-green-400' },
+    { name: 'React 18', bg: 'bg-cyan-100 dark:bg-cyan-900/30', text: 'text-cyan-600 dark:text-cyan-400' },
     { name: 'SQL', bg: 'bg-blue-100 dark:bg-blue-900/30', text: 'text-blue-600 dark:text-blue-400' },
-    { name: 'React', bg: 'bg-cyan-100 dark:bg-cyan-900/30', text: 'text-cyan-600 dark:text-cyan-400' },
   ];
 
   return (
@@ -42,13 +42,13 @@ export default function About() {
           <div className="w-full md:w-2/3" ref={textRef}>
             <h2 className="text-sm uppercase tracking-widest text-accent font-semibold mb-4">About Me</h2>
             <h3 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-6 leading-tight">
-              Backend-focused Software Engineer building clean, efficient architectures.
+              Full-Stack Software Engineer building scalable backend & AI-driven systems.
             </h3>
             <p className="text-lg text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
-              With 2 years of experience at Prodapt, I specialize in the Java/Spring Boot ecosystem and SQL. I have a proven track record of developing mission-critical features for Verizon’s core Customer Wave Services to manage circuit creation and actual network bandwidth.
+              With 2+ years of experience at Prodapt, I build scalable enterprise applications using Java (8/21), Spring Boot, Microservices, SQL, and React. I have a proven track record of engineering mission-critical backend services for Verizon’s Customer Wave Services to automate circuit creation and network bandwidth management.
             </p>
             <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-              I am passionate about building scalable digital systems, optimizing databases, and ensuring high availability of infrastructure through robust microservices and Domain-Driven Design.
+              Alongside enterprise telecom infrastructure, I develop AI-driven full-stack web applications and autonomous incident triage tools, focusing on RESTful API design, database query optimization, CI/CD, and clean, maintainable code.
             </p>
           </div>
 

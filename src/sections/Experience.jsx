@@ -47,21 +47,20 @@ export default function Experience() {
 
   const experiences = [
     {
-      title: "Associate Software Engineer",
+      title: "Associate Software Engineer (ASE)",
       company: "Prodapt",
       client: "Verizon",
       date: "2024 - Present",
       points: [
-        "Engineered and deployed scalable backend services and feature enhancements for Verizon's Customer Wave Services application using Java and Spring Boot, driving core network provisioning capabilities.",
-        "Architected business logic to automate circuit creation, bandwidth management, and network traffic capture.",
-        "Designed and optimized complex SQL queries to manage massive datasets, improving data retrieval efficiency.",
-        "Managed the end-to-end feature lifecycle using Git and Agile methodologies, resolving production bugs for zero-downtime operations."
+        "Engineered and deployed scalable backend services and feature enhancements for Verizon's core telecom application using Java and Spring Boot, driving core network provisioning capabilities.",
+        "Architected maintainable business logic to automate circuit creation, bandwidth management, and network traffic capture, ensuring high availability of enterprise telecom infrastructure.",
+        "Designed and optimized complex SQL queries to manage massive datasets, improving data retrieval efficiency, transactional reliability, and overall application performance.",
+        "Managed the end-to-end feature lifecycle using Git and Agile/Scrum methodologies, performing root cause analysis (RCA) and resolving production defects to ensure zero-downtime operations."
       ]
     },
-    // Adding a placeholder for earlier experience or education if needed to make the timeline look fuller
     {
       title: "Bachelor of Engineering",
-      company: "Vel Tech High Tech Engineering College",
+      company: "Vel Tech High Tech Engineering College, Avadi, Chennai",
       date: "Graduated",
       points: [
         "Focused on core computer science concepts, object-oriented programming, and software engineering principles.",

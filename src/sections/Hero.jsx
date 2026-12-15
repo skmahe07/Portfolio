@@ -71,7 +71,7 @@ export default function Hero() {
         </h1>
         <div ref={titleRef} className="overflow-hidden">
           <p className="text-xl md:text-3xl text-slate-600 dark:text-slate-300 font-medium">
-            Backend Software Engineer
+            Full-Stack Software Engineer
           </p>
           <div className="mt-8 flex justify-center gap-4">
             <a href="#projects" className="px-8 py-3 bg-accent text-white rounded-full font-medium hover:bg-accent/90 transition-colors hoverable shadow-lg shadow-accent/20">

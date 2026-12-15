@@ -3,8 +3,8 @@ import { motion } from 'framer-motion';
 
 const skillsData = [
   {
-    category: "Programming Languages",
-    skills: ["Java (Core, Advanced, Java 8)", "JavaScript", "SQL", "Python (Basic)"],
+    category: "Languages",
+    skills: ["Java (Core, Advanced, Java 8+, Java 21)", "JavaScript (ES6+)", "SQL", "Python", "HTML5", "CSS3"],
     colSpan: "md:col-span-2",
     gradient: "from-blue-500/20 to-indigo-500/20",
     darkGradient: "dark:from-blue-500/10 dark:to-indigo-500/10",
@@ -13,8 +13,8 @@ const skillsData = [
     darkTagBg: "dark:bg-blue-400/10 dark:hover:bg-blue-400/25 dark:border-blue-400/20 dark:hover:border-blue-400/60"
   },
   {
-    category: "Frameworks & Libraries",
-    skills: ["Spring Boot", "Spring Security", "Spring Data JPA", "Hibernate (ORM)", "React.js"],
+    category: "Backend & Frameworks",
+    skills: ["Spring Boot", "Spring Security", "Spring Data JPA", "Hibernate (ORM)", "FastAPI", "Microservices Architecture", "RESTful APIs", "gRPC"],
     colSpan: "md:col-span-2",
     gradient: "from-emerald-500/20 to-teal-500/20",
     darkGradient: "dark:from-emerald-500/10 dark:to-teal-500/10",
@@ -23,8 +23,28 @@ const skillsData = [
     darkTagBg: "dark:bg-emerald-400/10 dark:hover:bg-emerald-400/25 dark:border-emerald-400/20 dark:hover:border-emerald-400/60"
   },
   {
-    category: "Architecture & Design",
-    skills: ["Microservices", "Domain-Driven Design (DDD)", "Monolithic", "API Gateway Pattern", "Design Patterns", "Kafka", "RabbitMQ"],
+    category: "Frontend",
+    skills: ["React.js (React 18)"],
+    colSpan: "md:col-span-1",
+    gradient: "from-cyan-500/20 to-sky-500/20",
+    darkGradient: "dark:from-cyan-500/10 dark:to-sky-500/10",
+    accent: "text-cyan-400",
+    tagBg: "bg-cyan-500/10 hover:bg-cyan-500/25 border-cyan-500/20 hover:border-cyan-400/60",
+    darkTagBg: "dark:bg-cyan-400/10 dark:hover:bg-cyan-400/25 dark:border-cyan-400/20 dark:hover:border-cyan-400/60"
+  },
+  {
+    category: "Databases & Caching",
+    skills: ["MySQL", "PostgreSQL", "Oracle SQL", "MongoDB", "Redis", "RDBMS", "Query Optimization"],
+    colSpan: "md:col-span-3",
+    gradient: "from-orange-500/20 to-amber-500/20",
+    darkGradient: "dark:from-orange-500/10 dark:to-amber-500/10",
+    accent: "text-orange-400",
+    tagBg: "bg-orange-500/10 hover:bg-orange-500/25 border-orange-500/20 hover:border-orange-400/60",
+    darkTagBg: "dark:bg-orange-400/10 dark:hover:bg-orange-400/25 dark:border-orange-400/20 dark:hover:border-orange-400/60"
+  },
+  {
+    category: "Cloud, DevOps & Messaging",
+    skills: ["Docker", "Docker Compose", "Kubernetes", "Jenkins", "CI/CD", "Apache Kafka", "RabbitMQ"],
     colSpan: "md:col-span-2",
     gradient: "from-purple-500/20 to-violet-500/20",
     darkGradient: "dark:from-purple-500/10 dark:to-violet-500/10",
@@ -33,9 +53,9 @@ const skillsData = [
     darkTagBg: "dark:bg-purple-400/10 dark:hover:bg-purple-400/25 dark:border-purple-400/20 dark:hover:border-purple-400/60"
   },
   {
-    category: "APIs",
-    skills: ["REST", "RESTful APIs", "gRPC"],
-    colSpan: "md:col-span-1",
+    category: "Security, Testing & Tools",
+    skills: ["JWT", "OAuth2", "JUnit", "OpenAPI/Swagger", "Git", "GitHub", "GitLab", "Postman", "JIRA (Agile/Scrum)", "Maven", "Gradle", "iTextPDF"],
+    colSpan: "md:col-span-2",
     gradient: "from-rose-500/20 to-pink-500/20",
     darkGradient: "dark:from-rose-500/10 dark:to-pink-500/10",
     accent: "text-rose-400",
@@ -43,48 +63,8 @@ const skillsData = [
     darkTagBg: "dark:bg-rose-400/10 dark:hover:bg-rose-400/25 dark:border-rose-400/20 dark:hover:border-rose-400/60"
   },
   {
-    category: "Security & Auth",
-    skills: ["JWT", "Spring Security"],
-    colSpan: "md:col-span-1",
-    gradient: "from-red-500/20 to-orange-500/20",
-    darkGradient: "dark:from-red-500/10 dark:to-orange-500/10",
-    accent: "text-red-400",
-    tagBg: "bg-red-500/10 hover:bg-red-500/25 border-red-500/20 hover:border-red-400/60",
-    darkTagBg: "dark:bg-red-400/10 dark:hover:bg-red-400/25 dark:border-red-400/20 dark:hover:border-red-400/60"
-  },
-  {
-    category: "Databases",
-    skills: ["MySQL", "PostgreSQL", "Oracle SQL", "MongoDB", "Redis", "RDBMS"],
-    colSpan: "md:col-span-2",
-    gradient: "from-orange-500/20 to-amber-500/20",
-    darkGradient: "dark:from-orange-500/10 dark:to-amber-500/10",
-    accent: "text-orange-400",
-    tagBg: "bg-orange-500/10 hover:bg-orange-500/25 border-orange-500/20 hover:border-orange-400/60",
-    darkTagBg: "dark:bg-orange-400/10 dark:hover:bg-orange-400/25 dark:border-orange-400/20 dark:hover:border-orange-400/60"
-  },
-  {
-    category: "Cloud & DevOps",
-    skills: ["Docker", "Kubernetes", "Jenkins", "CI/CD"],
-    colSpan: "md:col-span-2",
-    gradient: "from-cyan-500/20 to-sky-500/20",
-    darkGradient: "dark:from-cyan-500/10 dark:to-sky-500/10",
-    accent: "text-cyan-400",
-    tagBg: "bg-cyan-500/10 hover:bg-cyan-500/25 border-cyan-500/20 hover:border-cyan-400/60",
-    darkTagBg: "dark:bg-cyan-400/10 dark:hover:bg-cyan-400/25 dark:border-cyan-400/20 dark:hover:border-cyan-400/60"
-  },
-  {
-    category: "Tools & Platforms",
-    skills: ["Git", "GitHub", "GitLab", "Postman", "JIRA (Agile/Scrum)", "Maven", "Gradle", "iTextPDF"],
-    colSpan: "md:col-span-2",
-    gradient: "from-slate-500/20 to-gray-500/20",
-    darkGradient: "dark:from-slate-400/10 dark:to-gray-400/10",
-    accent: "text-slate-400",
-    tagBg: "bg-slate-500/10 hover:bg-slate-500/25 border-slate-500/20 hover:border-slate-400/60",
-    darkTagBg: "dark:bg-slate-400/10 dark:hover:bg-slate-400/25 dark:border-slate-400/20 dark:hover:border-slate-400/60"
-  },
-  {
-    category: "Core Engineering Competencies",
-    skills: ["Backend Development", "Object-Oriented Programming (OOP)", "Database Optimization", "Core Network Provisioning", "Root Cause Analysis (RCA)", "Software Development Life Cycle (SDLC)"],
+    category: "Core Competencies",
+    skills: ["Object-Oriented Design (OOP)", "Clean Code", "Design Patterns", "Domain-Driven Design (DDD)", "Core Network Provisioning", "Root Cause Analysis (RCA)", "Debugging", "SDLC"],
     colSpan: "md:col-span-4",
     gradient: "from-amber-500/20 to-yellow-500/20",
     darkGradient: "dark:from-amber-500/10 dark:to-yellow-500/10",
