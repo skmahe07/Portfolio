@@ -47,15 +47,21 @@ export default function Experience() {
 
   const experiences = [
     {
-      title: "Associate Software Engineer (ASE)",
+      title: "Software Engineer",
       company: "Prodapt",
       client: "Verizon",
       date: "2024 - Present",
       points: [
-        "Engineered and deployed scalable backend services and feature enhancements for Verizon's core telecom application using Java and Spring Boot, driving core network provisioning capabilities.",
-        "Architected maintainable business logic to automate circuit creation, bandwidth management, and network traffic capture, ensuring high availability of enterprise telecom infrastructure.",
-        "Designed and optimized complex SQL queries to manage massive datasets, improving data retrieval efficiency, transactional reliability, and overall application performance.",
-        "Managed the end-to-end feature lifecycle using Git and Agile/Scrum methodologies, performing root cause analysis (RCA) and resolving production defects to ensure zero-downtime operations."
+        "Built the backend flow that automates circuit creation end to end: a customer request is validated, checked against inventory, and turned into a provisioned circuit, replacing a manual, multi-team process. Developed with Java 21 and Spring Boot microservices, structured around DDD (circuit, bandwidth profile and order as separate aggregates).",
+        "Implemented on-demand bandwidth upgrade/downgrade for live circuits with validation, rollback on failure and idempotent retries so a repeated request never double-provisions. Applied Strategy and State patterns to keep order types and circuit lifecycle states out of nested if/else logic.",
+        "Moved long-running provisioning steps onto Apache Kafka so order intake no longer blocks on downstream network responses. Added dead-letter handling and retry policies, reducing failed-order backlog and keeping the system stable during peak order volumes.",
+        "Integrated provisioning services with downstream inventory and network systems over gRPC for low-latency calls, while exposing REST APIs documented with OpenAPI/Swagger and verified with Postman for external consumers.",
+        "Implemented network traffic capture to record bandwidth usage per circuit, enabling utilization reporting and capacity decisions. Stored high-volume event payloads in MongoDB and relational order data in Oracle SQL / PostgreSQL using Spring Data JPA and Hibernate.",
+        "Resolved slow APIs by analysing Oracle SQL execution plans, adding indexes and rewriting joins and subqueries over large tables. Used Redis for caching reference data such as bandwidth tiers and site details, and for atomic counters and rate limiting on high-traffic APIs, cutting repeated database hits and protecting downstream systems.",
+        "Secured service endpoints with Spring Security, JWT, OAuth2 and SSO, covering token validation, single sign-on and role-based access so only authorized teams can trigger provisioning or modification actions.",
+        "Upgraded modules from Java 8 to Java 21, adopting records, streams and modern APIs to remove boilerplate, and verified behavior with JUnit regression suites before release.",
+        "Owned production incidents: traced failures through logs, Kafka offsets and database state to identify root causes such as race conditions, bad data and timeouts, then shipped permanent fixes and runbooks that reduced repeat defects and supported zero-downtime releases.",
+        "Delivered through Jenkins CI/CD pipelines (Maven/Gradle, Git branching) with Docker images deployed to Kubernetes. Took part in code reviews, sprint planning and estimation in Agile/Scrum using JIRA."
       ]
     },
     {
